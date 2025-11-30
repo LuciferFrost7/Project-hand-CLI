@@ -1,4 +1,4 @@
-# Project - vhnd-cli
+# Project - hand-cli
 
 ## Used libraries
 
