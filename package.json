@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "bin": {
+    "hand": "./bin/index.js"
+  },
   "scripts": {
     "clean": "npx rimraf build",
     "build": "npm run clean && tsc && tsc-alias"
@@ -10,9 +13,10 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "devDependencies": {
     "@types/node": "^24.10.1",
+    "@types/prompt-sync": "^4.2.3",
     "prettier": "^3.7.3",
     "rimraf": "^6.1.2",
     "tsc-alias": "^1.8.16",
@@ -20,6 +24,8 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "commander": "^14.0.2"
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "prompt-sync": "^4.2.0"
   }
 }
